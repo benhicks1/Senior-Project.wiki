@@ -1,0 +1,3 @@
+This week I worked on the schedule viewer. I imported a few calendar widgets. After watching some videos, I figured out how to make the GUI I wanted. I made a screen that has a monthly view (like a page of an actual calendar) with colored, stackable 'bars' representing the activities for each day. I think there may be some problems if you add too many events in a day, just with the display of it. I also made some progress on the admin/coach view. They can now see schedules/create schedules for players. Next week I want to work on player/coach messaging, and maybe some type of macro tracking /meal features. 
+
+Sidenote: I can't find my week 1 or 2 wiki entries anywhere. I'm not sure if they were in this project or another one, but I did them...
