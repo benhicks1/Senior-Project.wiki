@@ -1,0 +1,4 @@
+This week I did the homescreen real nice
+I made the tabs
+
+I started this week by working on making a persistent tab feature in the top left of the app. Since I worked on drawers and such last week, it made these efforts a little easier. Next I worked on the homescreen. I wasn't really focused on the aesthetics so much as the functionality. I got a feature that shows your tasks for the day. I also implemented a system to watch videos and set up a preliminary tab for that. Overall I'd say it was a productive week. Next week I want to do some macro counting stuff maybe and some calendar improvements. I also still need to set up player-coach interfacing/messaging.
